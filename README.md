@@ -1,6 +1,4 @@
 # Kasparro FSE AI Resume Screening & Ranking
-
-![Kasparro-ai-resume-screening project poster](docs/artwork/project-poster.png)
 Assignment
 
 This is a command-line program. It reads a folder of PDF resumes and writes a ranked shortlist for an SDE internship that needs real Python and a practical AI or agentic project.
